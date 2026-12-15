@@ -15,6 +15,6 @@ Please place links here to the README.md's for each of your labs here:
 
 [Lab 6. Little Interactions Everywhere](Lab%206/)
 
-[Final Project](https://github.com/jovianw/Interactive-Lab-Hub/blob/Fall2026/Final%20Project/README.md)
+[Final Project](https://github.com/alexa482/Interactive-Lab-Hub1/tree/Fall2026/Final%2520Project)
 
 
